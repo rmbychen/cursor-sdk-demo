@@ -1,0 +1,31 @@
+{
+  "name": "nuxt-less-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "cursor-sdk:hello": "tsx scripts/cursor-sdk-hello.ts"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@cursor/sdk": "^1.0.12",
+    "nuxt": "^3.21.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "dotenv": "^16.5.0",
+    "less": "^4.2.2",
+    "tsx": "^4.19.4",
+    "typescript": "^5.7.3"
+  },
+  "overrides": {
+    "node-gyp": "^10.3.1",
+    "prebuild-install": "7.1.3"
+  }
+}
